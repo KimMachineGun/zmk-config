@@ -1,4 +1,5 @@
 name: zmk-keyboard-totem
 build:
+  kconfig: Kconfig
   settings:
     board_root: .
