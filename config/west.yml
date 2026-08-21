@@ -3,7 +3,7 @@ manifest:
     - name: zmkfirmware
       url-base: https://github.com/zmkfirmware
     - name: cornix
-      url-base: https://github.com/KimMachineGun
+      url-base: https://github.com/hitsmaxft
   projects:
     - name: zmk
       remote: zmkfirmware
@@ -11,6 +11,6 @@ manifest:
       import: app/west.yml
     - name: zmk-keyboard-cornix
       remote: cornix
-      revision: b661f3124451c1849bb30059d53b0d66f4edce2b
+      revision: ee80f2475b4310e761f5f271371e41172db8b5ca
   self:
     path: config
