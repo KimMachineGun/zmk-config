@@ -6,3 +6,10 @@ config ZMK_USER_CORNIX_BOARD_COMPAT
     bool
     default y if BOARD_CORNIX_LEFT_NRF52840_ZMK || BOARD_CORNIX_PH_LEFT_NRF52840_ZMK || BOARD_CORNIX_RIGHT_NRF52840_ZMK
     select ZMK_BOARD_COMPAT
+
+config ZMK_FATAL_AUTO_REBOOT
+    bool "Automatically reboot after fatal errors"
+    select REBOOT
+    help
+      Reboot instead of remaining halted after an unrecoverable Zephyr
+      fatal error.
